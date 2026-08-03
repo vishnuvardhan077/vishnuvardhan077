@@ -8,7 +8,7 @@
 
 ---
 # 💫 About Me:
-🔭 I’m currently studying Btech 2nd year<br>👯 I’m looking to collaborate on projects<br>🤝 I’m looking for help with communicating<br>🌱 I’m currently learning machine learning<br>💬 Ask me about python(basics)
+🔭 I’m currently studying Btech 3rd year<br>👯 I’m looking to collaborate on projects<br>🤝 I’m looking for help with communicating<br>🌱 I’m currently learning machine learning<br>💬 Ask me about python(basics)
 
 
 ## 🌐 Socials:
